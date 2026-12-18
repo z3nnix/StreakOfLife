@@ -3,15 +3,15 @@
 Conway's Game of Life — one step per day.
 
 ```
---- party 3 | gen 123 ---
+--- party 3 | gen 124 ---
 
 ████                                                                                                
 ████                                                                                                
                                                                                                     
                                                                                                     
-                        ░░                                                                ████      
-                          ██░░                                                            ████      
-                        ████                                                                        
+                          ░░                                                              ████      
+                            ██                                                            ████      
+                        ████░░                                                                      
                                                                                                     
                                                                                                     
                           ████                                            ████                      
