@@ -3,14 +3,14 @@
 Conway's Game of Life — one step per day.
 
 ```
---- party 3 | gen 65 ---
+--- party 3 | gen 66 ---
 
-██░░                                                                                                
-████    ██  ░░                                                                                      
+████                                                                                                
+████                                                                                                
                                                                                                     
-              ░░                                                                                    
+                                                                                                    
                                                                                           ████      
-        ██  ░░                                                                            ████      
+                                                                                          ████      
                                                                                                     
                                                                                                     
                                                                                                     
@@ -23,8 +23,8 @@ Conway's Game of Life — one step per day.
     ██                                                                                              
                                                                                                     
                                                                                                     
-        ░░                                                                                          
-      ██████                                                                                        
+      ░░██░░                                                                                        
+      ██  ██                                                                                        
       ██    ██                                                                  ████                
         ████                                                                  ██    ██              
                                                                                 ████
