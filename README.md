@@ -3,17 +3,17 @@
 Conway's Game of Life — one step per day.
 
 ```
---- party 2 | gen 37 ---
+--- party 2 | gen 38 ---
 
                                                                                                     
                                                                                                     
                                                                                                     
-                                ░░                  ██                                              
-                                ░░                ██  ██                                            
+                                                    ██                                              
                                                   ██  ██                                            
-                            ░░                      ██              ░░                              
-                                                                    ██                              
-                                                                    ░░                              
+                                                  ██  ██                                            
+                                                    ██                                              
+                                                                  ░░██░░                            
+                                                                                                    
                                                                                                     
                                                                                                     
                                                                                                     
@@ -31,8 +31,7 @@ Conway's Game of Life — one step per day.
     ████                                          ██  ██                                            
     ████                                          ██  ██                                            
                                                     ██                                              
-                                                                  ░░                                
-                                                              ░░    ██                    ████      
-                                                              ██    ░░                    ████      
-                                                                ░░
+                                                                                                    
+                                                                ░░░░██                    ████      
+                                                              ██░░░░                      ████
 ```
