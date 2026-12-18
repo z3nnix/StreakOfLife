@@ -3,7 +3,7 @@
 Conway's Game of Life — one step per day.
 
 ```
---- party 2 | gen 29 ---
+--- party 2 | gen 30 ---
 
                                                                                                     
                                                                                                     
@@ -11,11 +11,11 @@ Conway's Game of Life — one step per day.
                                 ████                ██                                              
                                 ████              ██  ██                                            
                                                   ██  ██                                            
-                        ░░                          ██              ░░                              
-                        ████                                        ██                              
-                      ░░  ██                                        ░░                              
+                        ██░░                        ██                                              
+                      ░░  ██                                      ░░██░░                            
+                          ██                                                                        
                                                                                                     
-                                              ░░░░      ░░░░                                        
+                                                                                                    
                                                                                                     
                                                                                                     
                                                                                                     
@@ -23,7 +23,7 @@ Conway's Game of Life — one step per day.
   ████                                                                                              
   ████                                                                                              
                                                                                                     
-        ████                                  ░░░░      ░░░░                                        
+        ████                                                                                        
         ████                                                                                        
                                                                                                     
                                                                                                     
@@ -31,8 +31,7 @@ Conway's Game of Life — one step per day.
     ████                                          ██  ██                                            
     ████                                          ██  ██                                            
                                                     ██                                              
-                                                                  ░░                                
-                                                              ░░    ██                    ████      
-                                                              ██    ░░                    ████      
-                                                                ░░
+                                                                                                    
+                                                                ░░░░██                    ████      
+                                                              ██░░░░                      ████
 ```
