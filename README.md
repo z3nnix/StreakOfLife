@@ -3,14 +3,14 @@
 Conway's Game of Life — one step per day.
 
 ```
---- party 3 | gen 118 ---
+--- party 3 | gen 119 ---
 
 ████                                                                                                
 ████                                                                                                
                                                                                                     
-                        ██                                                                          
-                    ░░  ██                                                                ████      
-                      ██░░                                                                ████      
+                      ░░                                                                            
+                        ██░░                                                              ████      
+                      ████                                                                ████      
                                                                                                     
                                                                                                     
                                                                                                     
@@ -18,8 +18,8 @@ Conway's Game of Life — one step per day.
                           ████                                            ████                      
                                                                                                     
                                                                                                     
-                ██                                                                                  
-                ░░                                                                                  
+                                                                                                    
+                                                                                                    
                                                                                                     
                                                                                                     
                                                                                                     
